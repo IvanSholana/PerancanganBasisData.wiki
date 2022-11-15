@@ -1,0 +1,15 @@
+# Definisi Pemodelan Data
+Model data adalah sebuah struktur yang mendasari basis data berupa alat konseptual yang mendeskripsikan data, hubungan antar data, dan batasan-batasan dari data. Pemodelan data digunakan karena memiliki beberapa manfaat seperti : 
+1. Mengurangi kesalahan dalam pengembangan perangkat lunak.
+2. Efisiensi kecepatan dalam mendesain dan membuat basis data.
+3. Mencipatakan konsistensi dalam dokumentasi data dan seluruh sistemnya.
+4. Mempermudah pemahaman terhadap database.
+Secara umum, pemodelan data terbagi menjadi 3 kelompok yaitu `Object-Based Data Model`, `Record-Based Data Model`, dan `Pyhsical Data Model`.
+
+![](https://i0.wp.com/why-change.com/wp-content/uploads/2020/11/concept-model.png?resize=800%2C420&ssl=1)
+
+# Object-Based Data Model
+Object based data model merupakan pemodelan data yang memiliki konsep-konsep objek di dalamnya seperti `entitas`, `atribut`, dan `relasi` atau hubungan antar entitas. Selain itu juga terdapat penggunaan konsep `encapsulasi` atau suatu objek seakan berupa sebuah kapsul berisikan komponen data sehingga satu objek akan terpisah satu sama lain. Pada Object based data model, terbagi kembali menjadi 3 jenis data model yaitu `Entity Relationship Model` , `Semantic Data Model`, dan `Binary Model`
+* ## Entity Relationship Model
+`ER Model` merupakan model data yang mendeskripsikan data berdasarkan `entity`, `atribut` dan `relationship`
+* Entity merupakan sebuah berupa fisik atau konseptual
