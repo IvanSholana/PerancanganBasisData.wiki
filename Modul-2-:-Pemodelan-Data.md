@@ -24,6 +24,10 @@ Object based data model merupakan pemodelan data yang memiliki konsep-konsep obj
 8. Key Atribute, merupakan atribut yang memiliki nilai yang uniqe dan bertugas untuk membedakan satu data dengan data yang lain.
 * ## Semantic Data Model
 `Semantic Data Model` merupakan pemodelan data yang mirip dengan `ER Model`, namun dalam relasinya ditambahkan penjelasan mengenai keterhubungan yang terjadi antara `entity` dengan `entity` lainnya.
-* ## 
 
 ![](https://study.com/cimages/multimages/16/0e671e99-7522-4ad4-80ee-14b3c0d0c2ac_semantic_model_example.png)
+
+* ## Object Oriented Data Model
+`Object Oriented Data Model` adalah pemodelan data yang berorientasikan terhadap objek untuk merepresentasikan struktur model datanya. Oleh karena itu, dalam pemodelannya `object oriented data model` menggunakan `object`, `atribut`, `class`, dan `method` dalam struktur model datanya. Selain itu, juga terdapat konsep/metode seperti `encapsulation` dan `inheritence`.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20201224205618/oo.png)
