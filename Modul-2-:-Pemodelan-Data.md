@@ -18,6 +18,12 @@ Object based data model merupakan pemodelan data yang memiliki konsep-konsep obj
 2. Simple Atribute, merupakan atribut yang tidak dapat dibadi lagi. Contoh simple atribut adalah umur.
 3. Single Valued Atribute, merupakan atribut yang hanya dapat memiliki satu buah nilai atau _value_. Contoh single value atribute adalah umur.
 4. Multi Valued Atribute, merupakan atribut yang dapat memiliki lebih dari satu nilai atau _value_. Contoh multi valued atribute adalah gelar.
-5. Derived Atribute. merupakan atribut yang nilai atau _valuenya_ dapat diambil dari atribut lain. Contoh dari derived atribute adalah umur yang dapat diambil nilainya dari atribut tanggal lahir.
+5. Derived Atribute, merupakan atribut yang nilai atau _valuenya_ dapat diambil dari atribut lain. Contoh dari derived atribute adalah umur yang nilainya dapat diambil dari atribut tanggal lahir.
 6. Stored Atribute, merupakan atribut asal dari nilai milik derived valued atribute.
-7. Complex Atribute  
+7. Complex Atribute, merupakan atribut yang memiliki multi valued atribut yang dilambangkan dengan tanda `{}` dan composite atribut yang dilambangkan dengan `()`. Contoh : `{CollageDegree(Collage, Year, Degree, Field)}`.
+8. Key Atribute, merupakan atribut yang memiliki nilai yang uniqe dan bertugas untuk membedakan satu data dengan data yang lain.
+* ## Semantic Data Model
+`Semantic Data Model` merupakan pemodelan data yang mirip dengan `ER Model`, namun dalam relasinya ditambahkan penjelasan mengenai keterhubungan yang terjadi antara `entity` dengan `entity` lainnya.
+* ## 
+
+![](https://study.com/cimages/multimages/16/0e671e99-7522-4ad4-80ee-14b3c0d0c2ac_semantic_model_example.png)
