@@ -9,19 +9,19 @@ Secara umum, pemodelan data terbagi menjadi 3 kelompok yaitu `Object-Based Data 
 ![](https://i0.wp.com/why-change.com/wp-content/uploads/2020/11/concept-model.png?resize=800%2C420&ssl=1)
 
 # Object-Based Data Model
-Object based data model merupakan pemodelan data yang memiliki konsep-konsep objek di dalamnya seperti `entitas`, `atribut`, dan `relasi` atau hubungan antar entitas. Selain itu juga terdapat penggunaan konsep `encapsulasi` atau suatu objek seakan berupa sebuah kapsul berisikan komponen data sehingga satu objek akan terpisah satu sama lain. Pada Object based data model, terbagi kembali menjadi 3 jenis data model yaitu `Entity Relationship Model` , `Semantic Data Model`, dan `Binary Model`
+Object based data model merupakan pemodelan data yang memiliki konsep-konsep objek di dalamnya seperti `entitas`, `atribut`, dan `relasi` atau hubungan antar entitas. Selain itu juga terdapat penggunaan konsep `encapsulasi` atau suatu objek seakan berupa sebuah kapsul berisikan komponen data sehingga satu objek akan terpisah satu sama lain. Pada Object based data model, terbagi kembali menjadi 3 jenis data model yaitu `Entity Relationship Model` , `Semantic Data Model`, dan `Object Oriented Data Model`
 * ## Entity Relationship Model
 `ER Model` merupakan model data yang mendeskripsikan data berdasarkan `entity`, `atribut` dan `relationship`
 * Entity merupakan sebuah keberadaan sesuatu secara fisik atau konseptual yang berada di dunia nyata. Contoh `Entity` secara fisik dapat berupa mahluk atau benda, dan contoh `Entity` secara konseptual dapat berupa sebuah pekerjaan, kursus, atau mata pelajaran.
 * Atribut merupakan sebuah properti atau ciri yang dimiliki dan mendiskripsikan sebuah `entity`. Atribut memiliki beberapa tipa yang terdiri dari : 
-1. Composite Atribute, merupakan atribut yang dapat dibagi menjadi beberapa atribut atau terdiri dari beberapa atribut. Contohnya adalah atribut nama yang dapat memiliki atribut nama depan, nama belakang, dan nama tengah.
-2. Simple Atribute, merupakan atribut yang tidak dapat dibadi lagi. Contoh simple atribut adalah umur.
-3. Single Valued Atribute, merupakan atribut yang hanya dapat memiliki satu buah nilai atau _value_. Contoh single value atribute adalah umur.
-4. Multi Valued Atribute, merupakan atribut yang dapat memiliki lebih dari satu nilai atau _value_. Contoh multi valued atribute adalah gelar.
-5. Derived Atribute, merupakan atribut yang nilai atau _valuenya_ dapat diambil dari atribut lain. Contoh dari derived atribute adalah umur yang nilainya dapat diambil dari atribut tanggal lahir.
-6. Stored Atribute, merupakan atribut asal dari nilai milik derived valued atribute.
-7. Complex Atribute, merupakan atribut yang memiliki multi valued atribut yang dilambangkan dengan tanda `{}` dan composite atribut yang dilambangkan dengan `()`. Contoh : `{CollageDegree(Collage, Year, Degree, Field)}`.
-8. Key Atribute, merupakan atribut yang memiliki nilai yang uniqe dan bertugas untuk membedakan satu data dengan data yang lain.
+1. `Composite Atribute`, merupakan atribut yang dapat dibagi menjadi beberapa atribut atau terdiri dari beberapa atribut. Contohnya adalah atribut nama yang dapat memiliki atribut nama depan, nama belakang, dan nama tengah.
+2. `Simple Atribute`, merupakan atribut yang tidak dapat dibadi lagi. Contoh simple atribut adalah umur.
+3. `Single Valued Atribute`, merupakan atribut yang hanya dapat memiliki satu buah nilai atau _value_. Contoh single value atribute adalah umur.
+4. `Multi Valued Atribute`, merupakan atribut yang dapat memiliki lebih dari satu nilai atau _value_. Contoh multi valued atribute adalah gelar.
+5. `Derived Atribute`, merupakan atribut yang nilai atau _valuenya_ dapat diambil dari atribut lain. Contoh dari derived atribute adalah umur yang nilainya dapat diambil dari atribut tanggal lahir.
+6. `Stored Atribute`, merupakan atribut asal dari nilai milik derived valued atribute.
+7. `Complex Atribute`, merupakan atribut yang memiliki multi valued atribut yang dilambangkan dengan tanda `{}` dan composite atribut yang dilambangkan dengan `()`. Contoh : `{CollageDegree(Collage, Year, Degree, Field)}`.
+8. `Key Atribute`, merupakan atribut yang memiliki nilai yang uniqe dan bertugas untuk membedakan satu data dengan data yang lain.
 * ## Semantic Data Model
 `Semantic Data Model` merupakan pemodelan data yang mirip dengan `ER Model`, namun dalam relasinya ditambahkan penjelasan mengenai keterhubungan yang terjadi antara `entity` dengan `entity` lainnya.
 
