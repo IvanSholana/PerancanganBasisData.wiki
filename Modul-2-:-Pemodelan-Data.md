@@ -14,10 +14,10 @@ Object based data model merupakan pemodelan data yang memiliki konsep-konsep obj
 `ER Model` merupakan model data yang mendeskripsikan data berdasarkan `entity`, `atribut` dan `relationship`
 * Entity merupakan sebuah keberadaan sesuatu secara fisik atau konseptual yang berada di dunia nyata. Contoh `Entity` secara fisik dapat berupa mahluk atau benda, dan contoh `Entity` secara konseptual dapat berupa sebuah pekerjaan, kursus, atau mata pelajaran.
 * Atribut merupakan sebuah properti atau ciri yang dimiliki dan mendiskripsikan sebuah `entity`. Atribut memiliki beberapa tipa yang terdiri dari : 
-1. Composite Atribute
-2. Simple Atribute
-3. Single Valued Atribute
-4. Multi Valued Atribute
-5. Derived Atribute
-6. Stored Atribute
+1. Composite Atribute, merupakan atribut yang dapat dibagi menjadi beberapa atribut atau terdiri dari beberapa atribut. Contohnya adalah atribut nama yang dapat memiliki atribut nama depan, nama belakang, dan nama tengah.
+2. Simple Atribute, merupakan atribut yang tidak dapat dibadi lagi. Contoh simple atribut adalah umur.
+3. Single Valued Atribute, merupakan atribut yang hanya dapat memiliki satu buah nilai atau _value_. Contoh single value atribute adalah umur.
+4. Multi Valued Atribute, merupakan atribut yang dapat memiliki lebih dari satu nilai atau _value_. Contoh multi valued atribute adalah gelar.
+5. Derived Atribute. merupakan atribut yang nilai atau _valuenya_ dapat diambil dari atribut lain. Contoh dari derived atribute adalah umur yang dapat diambil nilainya dari atribut tanggal lahir.
+6. Stored Atribute, merupakan atribut asal dari nilai milik derived valued atribute.
 7. Complex Atribute  
