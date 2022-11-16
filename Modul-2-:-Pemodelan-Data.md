@@ -42,4 +42,4 @@ Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubu
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20200727113000/network.png)
 
-3. `Model Relasional`
+3. `Model Relasional`. Model data ini merepresentasikan data dalam kumpulan tabel. Tabel di dalam relasional model disebut juga dengan `relation`, sehingga model relasional merepresentasikan data dalam bentuk kumpulan relasi. Tiap tabel terdiri dari baris dan kolom. Kolom disebut dengan `atributes` dan baris disebut dengan `tuple`. Selain itu juga terdapat istilah `domain` yaitu rentang nilai yang dapat digunakan untuk sebuah atribut dan entity. Kemudian juga terdapat `atomic value` yaitu nilai yang tidak dapat dibagi lagi, `atomic value` mirip dengan `simple atribute`. 
