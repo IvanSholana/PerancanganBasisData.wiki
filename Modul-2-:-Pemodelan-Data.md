@@ -33,10 +33,13 @@ Object based data model merupakan pemodelan data yang memiliki konsep-konsep obj
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20201224205618/oo.png)
 
 # Record Based Data Model
-Pemodelan data yang menggunakan rekaman atau `record` untuk menjelaskan hubungan antar datanya. Dalam `record based data model` terdapat beberapa tipe pemodelannya, yaitu : 
-1. `Model Hirarki`. Dalam pemodelan data menggunakan model hirarki, digunakan pemodelan hubugan antar data secara bertingkat dalam bentuk pohon atau `tree` dan tiap-tiap datanya digambarkan dalam bentuk `node`. Dlam model hierarki `node` dengan kedudukan tertinggi disebut dengan `root` dan `node` yang lebih tinggi dari `node` lainnya dan masih ada keterhubungan disebut `parrent` sedangkan yang lebih rendah disebut `child`. Dalam pemodelan hirarki relation yang dapat terjadi hanyalah `one-to-one` dan `one-to-many` sehingga dengan metode ini dapat terjadi _redudancy_ data.
+Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubungan antar datanya. Dalam `record based data model` terdapat beberapa tipe pemodelannya, yaitu : 
+1. `Model Hirarki`. Dalam pemodelan data menggunakan model hirarki, digunakan pemodelan hubugan antar data secara bertingkat dalam bentuk pohon atau `tree` dan tiap-tiap datanya digambarkan dalam bentuk `node`. Dalam model hierarki `node` dengan kedudukan tertinggi disebut dengan `root` dan `node` yang lebih tinggi dari `node` lainnya dan masih ada keterhubungan disebut `parrent` sedangkan yang lebih rendah disebut `child`. Dalam pemodelan hirarki relation yang dapat terjadi hanyalah `one-to-one` dan `one-to-many` sehingga dengan metode ini dapat terjadi _redudancy_ data.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20210628203735/gfg-660x293.PNG)
 
-2. `Model Jaringan`
+2. `Model Jaringan`. Dalam pemodelan ini mirip dengan `model hirarki` namun menyelesaikan permasalahan _redudancy_ data yang terjadi karena menerapkan metode relasi `many-to-many`.
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20200727113000/network.png)
+
 3. `Model Relasional`
