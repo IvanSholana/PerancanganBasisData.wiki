@@ -36,11 +36,11 @@ Object based data model merupakan pemodelan data yang memiliki konsep-konsep obj
 Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubungan antar datanya. Dalam `record based data model` terdapat beberapa tipe pemodelannya, yaitu : 
 1. `Model Hirarki`. Dalam pemodelan data menggunakan model hirarki, digunakan pemodelan hubugan antar data secara bertingkat dalam bentuk pohon atau `tree` dan tiap-tiap datanya digambarkan dalam bentuk `node`. Dalam model hierarki `node` dengan kedudukan tertinggi disebut dengan `root` dan `node` yang lebih tinggi dari `node` lainnya dan masih ada keterhubungan disebut `parrent` sedangkan yang lebih rendah disebut `child`. Dalam pemodelan hirarki relation yang dapat terjadi hanyalah `one-to-one` dan `one-to-many` sehingga dengan metode ini dapat terjadi _redudancy_ data.
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20210628203735/gfg-660x293.PNG)
+   ![](https://media.geeksforgeeks.org/wp-content/uploads/20210628203735/gfg-660x293.PNG)
 
 2. `Model Jaringan`. Dalam pemodelan ini mirip dengan `model hirarki` namun menyelesaikan permasalahan _redudancy_ data yang terjadi karena menerapkan metode relasi `many-to-many`.
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20200727113000/network.png)
+   ![](https://media.geeksforgeeks.org/wp-content/uploads/20200727113000/network.png)
 
 3. `Model Relasional`. Model data ini merepresentasikan data dalam kumpulan tabel. Tabel di dalam relasional model disebut juga dengan `relation`, sehingga model relasional merepresentasikan data dalam bentuk kumpulan relasi. Tiap tabel terdiri dari baris dan kolom. Kolom disebut dengan `atributes` dan baris disebut dengan `tuple`. Selain itu juga terdapat istilah `domain` yaitu rentang nilai yang dapat digunakan untuk sebuah atribut dan entity. 
 - Contoh dari `domain` adalah : Untuk menyusun sebuah nama maka domainnya adalah seluruh character alfabet yang memungkinkan untuk menyusun string dari nama.
@@ -50,14 +50,43 @@ Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubu
 
   Istilah lain yang terdapat di dalam relational data model adalah `kardinasilatas` atau jumlah dari `tuple` pada sebuah `relation`. Contoh dari `kardinalitas` adalah sebagai berikut :
 
-| NO |NAMA LENGKAP|
-| -- | ---------- |
-| 1 | IVAN SHOLANA |
-| 2 | SOEHARTO |
-| 3 | JOKO WIDODO |
-| 4 | MEGA WATI |
+  | NO |NAMA LENGKAP|
+  | -- | ---------- |
+  | 1 | IVAN SHOLANA |
+  | 2 | SOEHARTO |
+  | 3 | JOKO WIDODO |
+  | 4 | MEGA WATI |
 
-  Pada `relation` di atas nilai dari `kardinalitas` adalah **4** karena jumlah dari `tuple` adalah 4. Terdapat juga istilah `Relation of Schema` atau kumpulan relation dan schema dari sebuah `relational database`.
+  Pada `relation` di atas nilai dari `kardinalitas` adalah **4** karena jumlah dari `tuple` adalah 4. Terdapat juga istilah `Relation of Schema` atau kumpulan relation dan schema dari sebuah `relational database`. Berikut merupakan contoh dari Relational Database secara keseluruhan : 
 
-![](https://marcusvieiratech.files.wordpress.com/2019/05/screenshot-2019-05-28-at-23.23.05.png)
+  ![](https://marcusvieiratech.files.wordpress.com/2019/05/screenshot-2019-05-28-at-23.23.05.png)
 ## ER Diagram (Entity Relationship Diagram)
+ER Diagram merupakan diagram yang digunakan untuk melakukan pemodelan data dalam metode Entity Relationship Model. Dalam diagram ini, unsur-unsur penyusun pemodelan data disimbolkan menggunakan bentuk bangun dasar sebagai berikut : 
+1. Entintas, merupakan segala sesuatu yang datanya dapat disimpan yang terdiri dari bentuk fisik atau sebuah konsep. Dalam ERD entitas disimbolkan dengan bentuk persegi panjang. Entitas secara tingkatan terbagi menajadi 2 yaitu : `entity super type` yang merupakan perent dari `entity sub type` yang merupakan child. Kemudian, secara sifat entity juga terbagi menjadi `entitas reguler` yang keberadaannya tidak bergantung pada entitas lain, sebaliknya `entitas dependen` memiliki ketergantungan dengan entitas lain. 
+   
+   ![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/erd-symbols/Entity.PNG)
+
+2. Atribut, merupakan keterangan atau ciri yang mendekripsikan sebuah entitas. Atribut merupaka bagian yang disimpan di dalam sebuah entitas. Pada ERD, atribut disimbolkan dengan `elips`. 
+    
+   ![](https://www.conceptdraw.com/How-To-Guide/picture/erd-symbols-and-meanings/ERD-Symbols-Attribute.png)
+
+3. Relationship, merupakan hubungan antar satu atau lebih entitas. Pada ERD, `relationshop` disimbolkan dengan bentuk belah ketupat.
+ 
+   ![](https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/erd-symbols/RelationshipShape.PNG)
+   
+   Pada ERD, relationship terbagi menjadi beberapa macam yaitu antara lain
+   1. One-to-One, hubungan antar entity dengan satu entity hanya dapat terhubung dengan satu entity lain. Contoh : Satu orang hanya dapat memiliki satu pasport.
+      
+      ![](https://i0.wp.com/tutorialwing.com/wp-content/uploads/2018/12/tutorialwing-dbms-one-one-er-connectivity.png?resize=732%2C193&ssl=1)  
+ 
+   2. One-to-Many dan Many-to-One, hubungan antar entity dengan satu entity dapat terhubung dengan banyak entity lain, namun entity lain tersebut hanya dapat terhubung dengan satu entity saja. Contoh : Satu dosen dapat mengajar banyak mata kuliah, namun satu mata kuliah hanya dapat diajar oleh satu dosen.
+
+      ![](https://pinhome-blog-assets-public.s3.amazonaws.com/2021/11/erd-one-to-many.jpg)
+
+   3. Many-to-Many, hubungan antar entity yang mana antar entity dapat terhubung lebih dari satu entity. Contoh : Satu jenis barang dapat dipesan oleh banyak customer dan customer dapat memesan banyak jenis barang.
+     
+      ![](https://pinhome-blog-assets-public.s3.amazonaws.com/2021/11/erd-many-to-many.jpg)
+
+Berikut merupakan contoh diagram ERD secara lengkap : 
+
+![](https://www.learncomputerscienceonline.com/wp-content/uploads/2020/11/Entity-Relationship-Diagram-.jpg)
