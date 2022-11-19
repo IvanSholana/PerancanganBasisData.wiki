@@ -63,7 +63,7 @@ Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubu
   Pada `relation` di atas nilai dari `kardinalitas` adalah **4** karena jumlah dari `tuple` adalah 4. Terdapat juga istilah `Relation of Schema` atau kumpulan relation dan schema dari sebuah `relational database`. Berikut merupakan contoh dari Relational Database secara keseluruhan : 
 
   ![](https://marcusvieiratech.files.wordpress.com/2019/05/screenshot-2019-05-28-at-23.23.05.png)
-## ER Diagram (Entity Relationship Diagram)
+# ER Diagram (Entity Relationship Diagram)
 ER Diagram merupakan diagram yang digunakan untuk melakukan pemodelan data dalam metode Entity Relationship Model. Dalam diagram ini, unsur-unsur penyusun pemodelan data disimbolkan menggunakan bentuk bangun dasar sebagai berikut : 
 1. Entintas, merupakan segala sesuatu yang datanya dapat disimpan yang terdiri dari bentuk fisik atau sebuah konsep. Dalam ERD entitas disimbolkan dengan bentuk persegi panjang. Entitas secara tingkatan terbagi menajadi 2 yaitu : `entity super type` yang merupakan perent dari `entity sub type` yang merupakan child. Kemudian, secara sifat entity juga terbagi menjadi `entitas reguler` yang keberadaannya tidak bergantung pada entitas lain, sebaliknya `entitas dependen` memiliki ketergantungan dengan entitas lain. 
    
