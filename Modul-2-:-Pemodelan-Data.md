@@ -60,4 +60,4 @@ Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubu
   Pada `relation` di atas nilai dari `kardinalitas` adalah **4** karena jumlah dari `tuple` adalah 4. Terdapat juga istilah `Relation of Schema` atau kumpulan relation dan schema dari sebuah `relational database`.
 
 ![](https://marcusvieiratech.files.wordpress.com/2019/05/screenshot-2019-05-28-at-23.23.05.png)
-## ER Diagram (Entity Relational Diagram)
+## ER Diagram (Entity Relationship Diagram)
