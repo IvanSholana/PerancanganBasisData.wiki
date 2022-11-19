@@ -42,4 +42,21 @@ Pemodelan data yang menggunakan `record` atau baris kolom untuk menjelaskan hubu
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/20200727113000/network.png)
 
-3. `Model Relasional`. Model data ini merepresentasikan data dalam kumpulan tabel. Tabel di dalam relasional model disebut juga dengan `relation`, sehingga model relasional merepresentasikan data dalam bentuk kumpulan relasi. Tiap tabel terdiri dari baris dan kolom. Kolom disebut dengan `atributes` dan baris disebut dengan `tuple`. Selain itu juga terdapat istilah `domain` yaitu rentang nilai yang dapat digunakan untuk sebuah atribut dan entity. Kemudian juga terdapat `atomic value` yaitu nilai yang tidak dapat dibagi lagi, `atomic value` mirip dengan `simple atribute`. 
+3. `Model Relasional`. Model data ini merepresentasikan data dalam kumpulan tabel. Tabel di dalam relasional model disebut juga dengan `relation`, sehingga model relasional merepresentasikan data dalam bentuk kumpulan relasi. Tiap tabel terdiri dari baris dan kolom. Kolom disebut dengan `atributes` dan baris disebut dengan `tuple`. Selain itu juga terdapat istilah `domain` yaitu rentang nilai yang dapat digunakan untuk sebuah atribut dan entity. 
+- Contoh dari `domain` adalah : Untuk menyusun sebuah nama maka domainnya adalah seluruh character alfabet yang memungkinkan untuk menyusun string dari nama.
+  
+  Kemudian juga terdapat `atomic value` yaitu nilai yang tidak dapat dibagi lagi, `atomic value` mirip dengan `simple atribute`. Kemudian adalah `relation schema` yang merupakan deskripsi dari `relation` atau tabel, dinotasikan dengan `R` untuk nama dari `relation schema` dan `(A1,A2,....An)` untuk list dari atributnya dan terdapat juga istilah `degree` atau jumlah dari atribut suatu relation. 
+- Contoh Relation Schema : `Student(Name,NIM,IPK)`, memiliki `degree 6`.
+
+  Istilah lain yang terdapat di dalam relational data model adalah `kardinasilatas` atau jumlah dari `tuple` pada sebuah `relation`. Contoh dari `kardinalitas` adalah sebagai berikut :
+
+| NO |NAMA LENGKAP|
+| -- | ---------- |
+| 1 | IVAN SHOLANA |
+| 2 | SOEHARTO |
+| 3 | JOKO WIDODO |
+| 4 | MEGA WATI |
+
+  Pada `relation` di atas nilai dari `kardinalitas` adalah **4** karena jumlah dari `tuple` adalah 4. Terdapat juga istilah `Relation of Schema` atau kumpulan relation dan schema dari sebuah `relational database`.
+
+![](https://marcusvieiratech.files.wordpress.com/2019/05/screenshot-2019-05-28-at-23.23.05.png)
