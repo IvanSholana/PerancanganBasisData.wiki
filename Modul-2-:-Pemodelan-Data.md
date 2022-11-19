@@ -12,6 +12,7 @@ Secara umum, pemodelan data terbagi menjadi 3 kelompok yaitu `Object-Based Data 
 Object based data model merupakan pemodelan data yang memiliki konsep-konsep objek di dalamnya seperti `entitas`, `atribut`, dan `relasi` atau hubungan antar entitas. Selain itu juga terdapat penggunaan konsep `encapsulasi` atau suatu objek seakan berupa sebuah kapsul berisikan komponen data sehingga satu objek akan terpisah satu sama lain. Pada Object based data model, terbagi kembali menjadi 3 jenis data model yaitu `Entity Relationship Model` , `Semantic Data Model`, dan `Object Oriented Data Model`
 * ## Entity Relationship Model
 `ER Model` merupakan model data yang mendeskripsikan data berdasarkan `entity`, `atribut` dan `relationship`
+## ER Diagram (Entity Relational Diagram)
 * Entity merupakan sebuah keberadaan sesuatu secara fisik atau konseptual yang berada di dunia nyata. Contoh `Entity` secara fisik dapat berupa mahluk atau benda, dan contoh `Entity` secara konseptual dapat berupa sebuah pekerjaan, kursus, atau mata pelajaran.
 * Atribut merupakan sebuah properti atau ciri yang dimiliki dan mendiskripsikan sebuah `entity`. Atribut memiliki beberapa tipa yang terdiri dari : 
 1. `Composite Atribute`, merupakan atribut yang dapat dibagi menjadi beberapa atribut atau terdiri dari beberapa atribut. Contohnya adalah atribut nama yang dapat memiliki atribut nama depan, nama belakang, dan nama tengah.
