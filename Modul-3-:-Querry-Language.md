@@ -43,8 +43,31 @@
   | 3 | JOKO WIDODO | 
   | 4 | MEGA WATI |  
 
- 
+* **Union Operator (U)** 
+    
+    `Union Operator` adalah operator yang digunakan untuk membentuk dan menampilkan sautu relasi baru yang merupakan hasil penggabungan 2 atau lebih relasi. Pada operator ini terdapat syarat yang harus dipenuhi, yaitu jumlah atribut atau degreenya harus sama dan domain dari atribut tersebut juga harus sama. Selain itu, `union operator` ini juga memiliki sifat menghilangkan redudansi data pada relasi baru. Contoh dari penggunaan `Union Operator` adalah sebagai berikut : 
 
+  | A | B |  
+  | -- | -- |
+  | a | b |
+  | e | f | 
+  | a | d |   
 
+  | A | B |  
+  | -- | -- |
+  | c | d |
+  | a | d | 
+  | e | f |
+
+  Dengan menggunakan `R1 U R2`, maka relasi baru yang akan dihasilkan adalah sebagai berikut :   
+
+  | A | B |  
+  | -- | -- |
+  | a | b |
+  | e | f | 
+  | a | d |
+  | c | d |
+
+  Pada relasi baru yang terbentuk, dapat dilihat tuple dengan nilai e dan f mengalami redudansi atau terdapat pada R1 dan R2, sehingga pada relasi baru tuple tersebut hanya ditampilkan sekali atau redudansinya dihilangkan.
 
 ## Kalkulus Relasional
