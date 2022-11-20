@@ -54,7 +54,9 @@
    | 1 | IVAN SHOLANA |
    | 2 | SOEHARTO | 
    | 3 | JOKO WIDODO | 
-   | 4 | MEGA WATI |  
+   | 4 | MEGA WATI | 
+   
+  Pada penggunaan `Projector Operator` di atas, dapat dilihat bahwa kita hanya ingin menampilkan atribut NIM dan NAMA LENGKAP saja, sehingga terbentuk relasi baru dengan atribut yang tidak memiliki atribut NIM pada relasinya. 
 
 * **Union Operator (U)** 
     
