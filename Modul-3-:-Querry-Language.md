@@ -22,7 +22,7 @@
   ``````
   σ<NIM > 1 and IPK = 4.0>(MAHASISWA)
   ``````
-   Dengan menggunakan syntax berikut, maka akan dihasilkan relasi baru sebagai berikut : 
+   Dengan menggunakan syntax tersebut, maka akan dihasilkan relasi baru sebagai berikut : 
 
   | NIM |NAMA LENGKAP|IPK|  
   | -- | ---------- |---|
