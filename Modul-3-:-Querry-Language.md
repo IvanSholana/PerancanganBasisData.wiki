@@ -18,11 +18,11 @@
     | 3 | JOKO WIDODO |  3.9 |
     | 4 | MEGA WATI |  2.0 |
 
-    Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
+    Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Dengan begitu penulisan `selection operator` nya adalah sebagai berikut : 
   ``````
   σ<NIM > 1 and IPK = 4.0>(MAHASISWA)
   ``````
-   Dengan menggunakan syntax tersebut, maka akan dihasilkan relasi baru sebagai berikut : 
+   Dengan menggunakan _syntax_ tersebut, maka akan dihasilkan relasi baru sebagai berikut : 
 
   | NIM |NAMA LENGKAP|IPK|  
   | -- | ---------- |---|
@@ -30,7 +30,7 @@
 
 * **Projection Operator (π)**
 
-    `Projection Operator` adalah operator yang digunakan untuk menampilkan list dari atribut/kolom yang diinginkan dari sebuah tabel/relationn. Berikut merupakan syntax dari `Projection Operator` : 
+    `Projection Operator` adalah operator yang digunakan untuk menampilkan list dari atribut/kolom yang diinginkan dari sebuah tabel/relationn. Berikut merupakan _syntax_ dari `Projection Operator` : 
    `````
    π<attribute list>(R)
    ````` 
@@ -43,11 +43,11 @@
    | 3 | JOKO WIDODO |  3.9 |
    | 4 | MEGA WATI |  2.0 |
 
-   Kita ingin menampilkan 2 dari 3 atribut pada relasi **MAHASISWA** di atas, yaitu **NIM** dan **NAMA LENGKAP**. Untuk melakukan hal demikian, maka penulisan dari `Projection Operator` adalah sebagai berikut : 
+   Kita ingin menampilkan 2 dari 3 atribut pada relasi **MAHASISWA** di atas, yaitu **NIM** dan **NAMA LENGKAP**. Untuk melakukan hal tersebut, maka penulisan dari `Projection Operator` nya adalah sebagai berikut : 
   `````
   π<NIM,NAMA LENGKAP>(MAHASISWA)
   ````` 
-  Dengan demikian, maka hasil dari syntax tersebut adalah relasi baru berikut : 
+  Dengan demikian, maka hasil dari _syntax_ tersebut adalah relasi baru di bawah ini : 
 
    | NIM |NAMA LENGKAP|  
    | -- | ---------- |
@@ -108,7 +108,7 @@
   | e | f |
   | a | d | 
      
-  Pada relasi baru di atas terdapat kardinalitas sejumlah 2 yag terdiri dari 2 tuple berisi `a dan f` dan `a dan d`. Tuple tersebut merupakan tuple yang dimiliki oleh R1 dan R2, sehingga akan menjadi tuple pada relasi baru. Kemudian contoh lain dari intersection dapat dilihat pada _syntax_ berikut ini :
+  Pada relasi baru di atas terdapat `kardinalitas` sejumlah 2 yag terdiri dari 2 `tuple` berisi **a dan f** dan **a dan d**. `Tuple` tersebut merupakan tuple yang dimiliki oleh R1 dan R2, sehingga akan menjadi tuple pada relasi baru. Kemudian contoh lain dari `intersection` dapat dilihat pada _syntax_ berikut ini :
  
   `````
   Π kode_mk ( δ sks = 2 (MTKULIAH) ) ∩ Π kode_mk ( δ nim = ‘0641345’ (NILAI) )
