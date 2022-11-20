@@ -18,7 +18,7 @@
     | 3 | JOKO WIDODO |  3.9 |
     | 4 | MEGA WATI |  2.0 |
 
-    Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Maka dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
+    Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
   ``````
   σ<NIM > 1 and IPK = 4.0>(MAHASISWA)
   ``````
