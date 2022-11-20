@@ -6,46 +6,59 @@
 * **Selection Operator (σ)**
 
   `Selection Operator` merupakan operator unary yang digunakan untuk menampilkan data yang diinginkan. Berikut merupakan penulisan dari Selection Operator (σ) :
-   `σ<selection_condition>(R)`. Contoh penggunaan dari selection operator adalah sebagai berikut :
+   `````
+   σ<selection_condition>(R)
+   `````
+   Contoh penggunaan dari selection operator adalah sebagai berikut :
    
     | NIM |NAMA LENGKAP|IPK|  
-  | -- | ---------- |---|
-  | 1 | IVAN SHOLANA | 4.0 |
-  | 2 | SOEHARTO |  4.0 |
-  | 3 | JOKO WIDODO |  3.9 |
-  | 4 | MEGA WATI |  2.0 |
+    | -- | ---------- |---|
+    | 1 | IVAN SHOLANA | 4.0 |
+    | 2 | SOEHARTO |  4.0 |
+    | 3 | JOKO WIDODO |  3.9 |
+    | 4 | MEGA WATI |  2.0 |
 
-  Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Maka dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
-  `σ<NIM > 1 and IPK = 4.0>(MAHASISWA)` dengan menggunakan syntax berikut, maka akan dihasilkan relasi baru sebagai berikut : 
+    Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Maka dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
+  ``````
+  σ<NIM > 1 and IPK = 4.0>(MAHASISWA)
+  ``````
+   Dengan menggunakan syntax berikut, maka akan dihasilkan relasi baru sebagai berikut : 
 
-   | NIM |NAMA LENGKAP|IPK|  
+  | NIM |NAMA LENGKAP|IPK|  
   | -- | ---------- |---|
   | 2 | SOEHARTO |  4.0 |
 
 * **Projection Operator (π)**
 
     `Projection Operator` adalah operator yang digunakan untuk menampilkan list dari atribut/kolom yang diinginkan dari sebuah tabel/relationn. Berikut merupakan syntax dari `Projection Operator` : 
-    `π<attribute list>(R)`. Contoh dari penggunaan `Projection Operator` adalah sebagai berikut : 
+   `````
+   π<attribute list>(R)
+   ````` 
+   Contoh dari penggunaan `Projection Operator` adalah sebagai berikut : 
 
-  | NIM |NAMA LENGKAP|IPK|  
-  | -- | ---------- |---|
-  | 1 | IVAN SHOLANA | 4.0 |
-  | 2 | SOEHARTO |  4.0 |
-  | 3 | JOKO WIDODO |  3.9 |
-  | 4 | MEGA WATI |  2.0 |
+   | NIM |NAMA LENGKAP|IPK|  
+   | -- | ---------- |---|
+   | 1 | IVAN SHOLANA | 4.0 |
+   | 2 | SOEHARTO |  4.0 |
+   | 3 | JOKO WIDODO |  3.9 |
+   | 4 | MEGA WATI |  2.0 |
 
-  Kita ingin menampilkan 2 dari 3 atribut pada relasi **MAHASISWA** di atas, yaitu **NIM** dan **NAMA LENGKAP**. Untuk melakukan hal demikian, maka penulisan dari `Projection Operator` adalah sebagai berikut : `π<NIM,NAMA LENGKAP>(MAHASISWA)`. Dengan demikian, maka hasil dari syntax tersebut adalah relasi baru berikut : 
+   Kita ingin menampilkan 2 dari 3 atribut pada relasi **MAHASISWA** di atas, yaitu **NIM** dan **NAMA LENGKAP**. Untuk melakukan hal demikian, maka penulisan dari `Projection Operator` adalah sebagai berikut : 
+  `````
+  π<NIM,NAMA LENGKAP>(MAHASISWA)
+  ````` 
+  Dengan demikian, maka hasil dari syntax tersebut adalah relasi baru berikut : 
 
-  | NIM |NAMA LENGKAP|  
-  | -- | ---------- |
-  | 1 | IVAN SHOLANA |
-  | 2 | SOEHARTO | 
-  | 3 | JOKO WIDODO | 
-  | 4 | MEGA WATI |  
+   | NIM |NAMA LENGKAP|  
+   | -- | ---------- |
+   | 1 | IVAN SHOLANA |
+   | 2 | SOEHARTO | 
+   | 3 | JOKO WIDODO | 
+   | 4 | MEGA WATI |  
 
 * **Union Operator (U)** 
     
-    `Union Operator` adalah operator yang digunakan untuk membentuk dan menampilkan sautu relasi baru yang merupakan hasil penggabungan 2 atau lebih relasi. Pada operator ini terdapat syarat yang harus dipenuhi, yaitu jumlah atribut atau degreenya harus sama dan domain dari atribut tersebut juga harus sama. Selain itu, `union operator` ini juga memiliki sifat menghilangkan redudansi data pada relasi baru. Contoh dari penggunaan `Union Operator` adalah sebagai berikut : 
+    `Union Operator` adalah operator yang digunakan untuk membentuk dan menampilkan sautu relasi baru yang merupakan hasil penggabungan 2 atau lebih relasi yang mana seluruh tuple hanya dimiliki relasi A dan B hingga tuple ke-N dan tuple yang dimiliki oleh keseluruhan relasi tersebut . Pada operator ini terdapat syarat yang harus dipenuhi, yaitu jumlah atribut atau degreenya harus sama dan domain dari atribut tersebut juga harus sama. Selain itu, `union operator` ini juga memiliki sifat menghilangkan redudansi data pada relasi baru. Contoh dari penggunaan `Union Operator` adalah sebagai berikut : 
 
   | A | B |  
   | -- | -- |
@@ -69,5 +82,38 @@
   | c | d |
 
   Pada relasi baru yang terbentuk, dapat dilihat tuple dengan nilai e dan f mengalami redudansi atau terdapat pada R1 dan R2, sehingga pada relasi baru tuple tersebut hanya ditampilkan sekali atau redudansinya dihilangkan.
+
+* **Intersection Operator (∩)**
+  
+  `Intersection Operator` merupakan operator yang digunakan untuk membuat dan menampilkan sebuah relasi baru yang mana anggota atau tuple dari relasi baru tersebut merupakan tuple-tuple yang dimiliki oleh seluruh relasi yang diintersectionkan. Contoh dari penggunaan `intersection operator` adalah sebagai berikut : 
+  
+   | A | B |  
+  | -- | -- |
+  | a | b |
+  | e | f | 
+  | a | d |   
+
+  | A | B |  
+  | -- | -- |
+  | c | d |
+  | a | d | 
+  | e | f |
+
+  Dengan menggunakan `intersection operator` atau `R1 ∩ R2` maka akan dihasilkan sebuah relasi baru sebagai berikut : 
+  
+  | A | B |  
+  | -- | -- |
+  | e | f |
+  | a | d | 
+     
+  Pada relasi baru di atas terdapat kardinalitas sejumlah 2 yag terdiri dari 2 tuple berisi `a dan f` dan `a dan d`. Tuple tersebut merupakan tuple yang dimiliki oleh R1 dan R2, sehingga akan menjadi tuple pada relasi baru. Kemudian contoh lain dari intersection dapat dilihat pada _syntax_ berikut ini :
+ 
+  `````
+  Π kode_mk ( δ sks = 2 (MTKULIAH) ) ∩ Π kode_mk ( δ nim = ‘0641345’ (NILAI) )
+  `````  
+  
+  Pada _syntax_ tersebut terdapat `selector operator` dan `projector operator` yang telah dipelajari sebelumnya. Jika kita bahasakan syntax di atas maka dapat dibaca _tampilkan atribut kode_mk dengan syarat sks = 2 pada relasi MTKULIAH dan nim = '0641345' pada relasi NILAI_`.  
+
+
 
 ## Kalkulus Relasional
