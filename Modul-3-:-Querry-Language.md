@@ -22,6 +22,29 @@
   | -- | ---------- |---|
   | 2 | SOEHARTO |  4.0 |
 
-* **Projection Operator (∏)**
+* **Projection Operator (π)**
+
+    `Projection Operator` adalah operator yang digunakan untuk menampilkan list dari atribut/kolom yang diinginkan dari sebuah tabel/relationn. Berikut merupakan syntax dari `Projection Operator` : 
+    `π<attribute list>(R)`. Contoh dari penggunaan `Projection Operator` adalah sebagai berikut : 
+
+  | NIM |NAMA LENGKAP|IPK|  
+  | -- | ---------- |---|
+  | 1 | IVAN SHOLANA | 4.0 |
+  | 2 | SOEHARTO |  4.0 |
+  | 3 | JOKO WIDODO |  3.9 |
+  | 4 | MEGA WATI |  2.0 |
+
+  Kita ingin menampilkan 2 dari 3 atribut pada relasi **MAHASISWA** di atas, yaitu **NIM** dan **NAMA LENGKAP**. Untuk melakukan hal demikian, maka penulisan dari `Projection Operator` adalah sebagai berikut : `π<NIM,NAMA LENGKAP>(MAHASISWA)`. Dengan demikian, maka hasil dari syntax tersebut adalah relasi baru berikut : 
+
+  | NIM |NAMA LENGKAP|  
+  | -- | ---------- |
+  | 1 | IVAN SHOLANA |
+  | 2 | SOEHARTO | 
+  | 3 | JOKO WIDODO | 
+  | 4 | MEGA WATI |  
+
+ 
+
+
 
 ## Kalkulus Relasional
