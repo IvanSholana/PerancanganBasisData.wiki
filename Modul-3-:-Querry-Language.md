@@ -1,6 +1,27 @@
 # Query Language
 `Query language` adalah bahasa/perintah yang digunakan oleh user sebagai request kepada `DBMS` untuk mengambil data yang diinginkan dari database dan menyediakannya kepada user. Selain itu `Query Language` juga digunakan untuk melakukan 4 operasi utama dalam DBMS yaitu `CRUD (Create, Read, Update, dan Delete)`. Terdapat 2 jenis Query Language, yaitu `Procedural Query` dan `Non Procedural Query`. 
 # Procedural Query
+`Procedural Query Language` merupakan query language yang mana user menuliskan data apa yang diinginkan dan bagaimana cara mendapatkannya. Contoh ilustrasi dari `Procedural Query Languange` adalah _dirimu meminta teh kepada seseorang. Pada saat meminta dirimu juga menjelaskan cara membuat sebuah teh, dari merebut air hingga membawa teh tersebut ke dirimu_. Contoh dari `Procedural Query Language` adalah `Aljabar Relasional`.
 ## Aljarbar Relasional
-# Non Procedural Query
+* **Selection Operator (σ)**
+
+  `Selection Operator` merupakan operator unary yang digunakan untuk menampilkan data yang diinginkan. Berikut merupakan penulisan dari Selection Operator (σ) :
+   `σ<selection_condition>(R)`. Contoh penggunaan dari selection operator adalah sebagai berikut :
+   
+    | NIM |NAMA LENGKAP|IPK|  
+  | -- | ---------- |---|
+  | 1 | IVAN SHOLANA | 4.0 |
+  | 2 | SOEHARTO |  4.0 |
+  | 3 | JOKO WIDODO |  3.9 |
+  | 4 | MEGA WATI |  2.0 |
+
+  Kita ingin menampilkan keseluruhan data dengan IPK 4 dan NIM lebih dari 1 pada relasi di atas dengan nama relasi **MAHASISWA**. Maka dengan begitu penulisan selection operator untuk menghasilkan hasil tersebut adalah sebagai berikut : 
+  `σ<NIM > 1 and IPK = 4.0>(MAHASISWA)` dengan menggunakan syntax berikut, maka akan dihasilkan relasi baru sebagai berikut : 
+
+   | NIM |NAMA LENGKAP|IPK|  
+  | -- | ---------- |---|
+  | 2 | SOEHARTO |  4.0 |
+
+* **Projection Operator (∏)**
+
 ## Kalkulus Relasional
