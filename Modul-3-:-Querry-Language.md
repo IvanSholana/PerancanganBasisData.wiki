@@ -47,7 +47,7 @@
   `````
   π<NIM,NAMA LENGKAP>(MAHASISWA)
   ````` 
-  Dengan demikian, maka hasil dari _syntax_ tersebut adalah relasi baru di bawah ini : 
+  Dengan demikian, maka hasil dari _syntax_ tersebut adalah relasi baru sebagai berikut : 
 
    | NIM |NAMA LENGKAP|  
    | -- | ---------- |
@@ -116,6 +116,24 @@
   
   Pada _syntax_ tersebut terdapat `selector operator` dan `projector operator` yang telah dipelajari sebelumnya. Jika kita bahasakan syntax di atas maka dapat dibaca _tampilkan atribut kode_mk dengan syarat sks = 2 pada relasi MTKULIAH dan nim = '0641345' pada relasi NILAI_`.  
 
+* **Set Difference (-)**
+  Operasi yang digunakan untuk membuat sebuah relasi baru yang terdiri dari seluruh tuple yang dimiliki oleh R1 namun tidak dimiliki oleh R2. Contoh dari penggunaan `Set Difference` adalah sebagai berikut :
+  | A | B |  
+  | -- | -- |
+  | a | b |
+  | e | f | 
+  | a | d |   
 
+  | A | B |  
+  | -- | -- |
+  | c | d |
+  | a | d | 
+  | e | f |
+
+  Dengan menggunakan `R1-R2` maka akan dihasilkan relasi baru sebagai berikut : 
+  | A | B |  
+  | -- | -- |
+  | a | b |
+  Pada relasi di atas dapat dilihat tuple dengan value **a dan b** menjadi tuple relasi baru, hal tersebut dikarenakan tuple tersebut hanya dimiliki oleh R1.
 
 ## Kalkulus Relasional
