@@ -134,6 +134,39 @@
   | A | B |  
   | -- | -- |
   | a | b |
+
   Pada relasi di atas dapat dilihat tuple dengan value **a dan b** menjadi tuple relasi baru, hal tersebut dikarenakan tuple tersebut hanya dimiliki oleh R1.
+
+* **Cartesian Product (x)**
+  Merupakan operasi yang digunakan untuk melakukan kombinasi terhadap 2 relasi. Pada `Cartesia Product` akan dihasilkan relasi baru dengan tuple yang terdiri dari hasil kombinasi 2 relasi. Contoh dari penggunaan `Cartesian Product` adalah sebagai berikut : 
+
+  | A | B |  
+  | -- | -- |
+  | a | b |
+  | e | f | 
+  | a | d |   
+
+  | A | B |  
+  | -- | -- |
+  | c | d |
+  | a | d | 
+  | e | f |
+
+  Dengan menggunakan `Cartesian Product` maka akan dihasilkan relasi baru sebagai berikut : 
+
+  | A | B | C | D | 
+  | -- | -- | -- | -- |
+  | a | b | c | d |
+  | a | b | a | d |
+  | a | b | e | f |
+  | e | f | c | d |
+  | e | f | a | d |
+  | e | f | e | f |
+  | a | d | c | d |
+  | a | d | a | d |
+  | a | d | e | f |
+
+  Relasi di atas merupakan relasi baru yang dihasilkan dari kombinasi R1 dan R2.
+
 
 ## Kalkulus Relasional
